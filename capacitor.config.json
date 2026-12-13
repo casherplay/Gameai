@@ -1,0 +1,8 @@
+{
+  "appId": "com.scriptforge.app",
+  "appName": "ScriptForge IA",
+  "webDir": "www",
+  "plugins": {
+    "CapacitorHttp": { "enabled": true }
+  }
+}
